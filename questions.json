@@ -1,0 +1,226 @@
+{
+  "heading": "G6_Rounding Off And Estimate Sum And Difference Whole Numbers",
+  "topics": [
+    {
+      "heading": "Rounding Off And Estimate Sum And Difference Whole Numbers",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is 5,768 rounded to the nearest ten?"],
+    "options": [
+      { "text": "5,760" },
+      { "text": "5,770" },
+      { "text": "5,780" },
+      { "text": "5,790" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is 3,154 rounded to the nearest hundred?"],
+    "options": [
+      { "text": "3,100" },
+      { "text": "3,150" },
+      { "text": "3,200" },
+      { "text": "3,300" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is 9,432 rounded to the nearest thousand?"],
+    "options": [
+      { "text": "9,000" },
+      { "text": "9,400" },
+      { "text": "9,500" },
+      { "text": "10,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Identify the number that is not rounded correctly to the nearest hundred."],
+    "options": [
+      { "text": "4,357 → 4,400" },
+      { "text": "8,642 → 8,600" },
+      { "text": "6,278 → 6,300" },
+      { "text": "9,845 → 9,900" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is 5,472 rounded to the nearest ten?"],
+    "options": [
+      { "text": "5,480" },
+      { "text": "5,460" },
+      { "text": "5,470" },
+      { "text": "5,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is 9,158 rounded to the nearest hundred?"],
+    "options": [
+      { "text": "9,200" },
+      { "text": "9,100" },
+      { "text": "9,000" },
+      { "text": "9,150" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["What is 3,629 rounded to the nearest thousand?"],
+    "options": [
+      { "text": "3,000" },
+      { "text": "4,000" },
+      { "text": "3,600" },
+      { "text": "3,500" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A library counted its visitors as 7,438 last month. What is this number rounded to the nearest hundred?"],
+    "options": [
+      { "text": "7,400" },
+      { "text": "7,500" },
+      { "text": "7,440" },
+      { "text": "7,350" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which number correctly rounds to 20,000 when rounded to the nearest thousand?"],
+    "options": [
+      { "text": "20,499" },
+      { "text": "19,480" },
+      { "text": "20,612" },
+      { "text": "19,450" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the incorrectly rounded number (nearest hundred)."],
+    "options": [
+      { "text": "4,356 → 4,400" },
+      { "text": "9,821 → 9,800" },
+      { "text": "7,249 → 7,200" },
+      { "text": "1,678 → 1,600" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Estimate the sum by rounding each number to the nearest hundred: 8,765 + 1,342"],
+    "options": [
+      { "text": "9,000" },
+      { "text": "10,000" },
+      { "text": "10,100" },
+      { "text": "11,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Estimate the difference by rounding to the nearest thousand: 12,478 – 3,199"],
+    "options": [
+      { "text": "9,000" },
+      { "text": "10,000" },
+      { "text": "8,000" },
+      { "text": "11,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Sarah adds two numbers, and the sum rounds to 100 when rounded to the nearest 10. Which pair of numbers could she have added?"],
+    "options": [
+      { "text": "43 and 61" },
+      { "text": "58 and 52" },
+      { "text": "39 and 49" },
+      { "text": "45 and 46" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Olivia subtracts two numbers and gets a difference that rounds to 300 when rounded to the nearest 100. Which could be her numbers?"],
+    "options": [
+      { "text": "865 and 422" },
+      { "text": "890 and 490" },
+      { "text": "1,245 and 890" },
+      { "text": "1,030 and 731" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["If we estimate the sum 6,125 + 4,783 by rounding each number to the nearest thousand, we get 10,000."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["If we estimate the sum 5,276 + 3,867 by rounding each number to the nearest hundred the result is 9200."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["Estimate the following difference by rounding each number to the nearest hundred we get 5,400.<br>7,923 - 2,489"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Mia adds two numbers and gets a sum that rounds to 6,000 when rounded to the nearest 1,000. Which of these could be her numbers?"],
+    "options": [
+      { "text": "3,100 and 2,900" },
+      { "text": "3,500 and 3,100" },
+      { "text": "2,800 and 3,800" },
+      { "text": "3,900 and 3,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["Ryan subtracts two numbers and gets a difference that rounds to 400 when rounded to the nearest 100. Which could be his numbers?"],
+    "options": [
+      { "text": "854 and 400" },
+      { "text": "950 and 522" },
+      { "text": "1,023 and 712" },
+      { "text": "700 and 399" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["A store has 2,768 pencils in stock. They sell 1,389 pencils. About how many are left? (Round to nearest hundred)"],
+    "options": [
+      { "text": "1,000" },
+      { "text": "1,200" },
+      { "text": "1,400" },
+      { "text": "1,500" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
